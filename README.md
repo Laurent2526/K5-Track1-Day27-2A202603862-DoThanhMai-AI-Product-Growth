@@ -96,7 +96,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: Do Thanh Mai
+- Họ và tên: Đỗ Thanh Mai
 - Mã học viên: 2A202603862
 - Lớp: K5 · Track 1
 - Bài đã chọn: A · Keeply
