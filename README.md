@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Độ sụt giữ chân W4→W6, đợt mới nhất (Đợt 3, sau chiến dịch quảng cáo lớn) đang 17,5%/tuần so với ngưỡng đỏ 2,0%/tuần, màu ĐỎ.
+- Luật chạy đầu tiên: Luật 1, vì Đợt 2 (≈ 2,9%/tuần) và Đợt 3 (17,5%/tuần) là 2 đợt liên tiếp vượt ngưỡng đỏ 2,0%/tuần, nên sáng thứ Hai tôi dừng kênh quảng cáo đã mang về Đợt 3 và gọi 20 người đã bỏ sau W1.
+- Tôi sẽ KHÔNG: tăng ngân sách hay mở kênh quảng cáo mới để bù số đăng ký bị hụt, cho tới khi có 1 đợt mới đạt L2 ≤ 2,0%/tuần.
